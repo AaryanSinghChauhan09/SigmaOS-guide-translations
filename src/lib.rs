@@ -12,13 +12,23 @@ pub struct TranslationCatalog {
 
 impl TranslationCatalog {
     pub fn new(locale: &str) -> Self {
-        Self { locale: locale.to_string(), entries: Vec::new() }
+        Self {
+            locale: locale.to_string(),
+            entries: Vec::new(),
+        }
     }
     pub fn add_message(&mut self, msgid: &str, msgstr: &str) {
-        self.entries.push(TranslationEntry { msgid: msgid.into(), msgstr: msgstr.into() });
+        self.entries.push(TranslationEntry {
+            msgid: msgid.into(),
+            msgstr: msgstr.into(),
+        });
     }
     pub fn translate<'a>(&'a self, msgid: &'a str) -> &'a str {
-        self.entries.iter().find(|e| e.msgid == msgid).map(|e| e.msgstr.as_str()).unwrap_or(msgid)
+        self.entries
+            .iter()
+            .find(|e| e.msgid == msgid)
+            .map(|e| e.msgstr.as_str())
+            .unwrap_or(msgid)
     }
 }
 
