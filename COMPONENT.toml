@@ -7,6 +7,6 @@ upstream_inspirations = ['https://github.com/linuxmint/mint-translations']
 
 [consolidation]
 status = "consolidated"
-into = "SigmaOS-locale-manager"
+into = "SigmaOS-api-documentation"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-locale-manager (working implementation); repo archived (reversible via unarchive)."
