@@ -4,3 +4,9 @@ tier = 4
 description = "Translation guide & tooling"
 contracts = ['translations-catalog', 'gettext-validator', 'locale-coverage-checker']
 upstream_inspirations = ['https://github.com/linuxmint/mint-translations']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-locale-manager"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-locale-manager (working implementation); repo archived (reversible via unarchive)."
