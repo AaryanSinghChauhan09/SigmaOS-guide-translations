@@ -1,6 +1,6 @@
 ---
 name: sigmaos-guide-translations-maintenance
-description: Maintain SigmaOS-guide-translations (system): Translation guide & tooling
+description: "Maintain SigmaOS-guide-translations (system): Translation guide & tooling"
 ---
 
 # SigmaOS-guide-translations Maintenance & Parity Skill
