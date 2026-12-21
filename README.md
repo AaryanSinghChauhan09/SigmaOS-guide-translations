@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-api-documentation`
+
+Thin scaffold/placeholder consolidated into SigmaOS-locale-manager (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
