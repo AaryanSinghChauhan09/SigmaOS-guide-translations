@@ -10,3 +10,6 @@ status = "consolidated"
 into = "SigmaOS-api-documentation"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-locale-manager (working implementation); repo archived (reversible via unarchive)."
+
+[maturity]
+status = "implemented"
