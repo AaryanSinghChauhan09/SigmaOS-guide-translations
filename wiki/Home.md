@@ -4,7 +4,7 @@ Translation guide & tooling
 
 ## Overview
 
-`SigmaOS-guide-translations` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-guide-translations` — Translation guide & tooling. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
