@@ -5,7 +5,7 @@ description = "Translation guide & tooling"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['translations-catalog', 'gettext-validator', 'locale-coverage-checker']
-upstream_inspirations = ['https://github.com/linuxmint/mint-translations']
+upstream = ["https://github.com/linuxmint/mint-translations"]
 
 [consolidation]
 status = "consolidated"
