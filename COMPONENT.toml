@@ -2,6 +2,7 @@
 name = "SigmaOS-guide-translations"
 tier = 4
 description = "Translation guide & tooling"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['translations-catalog', 'gettext-validator', 'locale-coverage-checker']
 upstream_inspirations = ['https://github.com/linuxmint/mint-translations']
